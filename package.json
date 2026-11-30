@@ -1,0 +1,10 @@
+{
+  "name": "lab7-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №7: SQLite и CRUD-операции над билетами",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js", "test": "node --test", "test:db": "node --test test/db.test.js"},
+  "engines": {"node": ">=22.13.0"},
+  "dependencies": {"express": "^4.21.2"}
+}
